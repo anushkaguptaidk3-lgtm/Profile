@@ -1,4 +1,4 @@
-# Profil
+# Profile
 <br>
 Name:Anushka Gupta
 </br><br>
